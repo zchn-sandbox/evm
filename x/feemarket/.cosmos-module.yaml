@@ -1,0 +1,17 @@
+module: x/feemarket
+repo: cosmos/evm
+go_package: github.com/cosmos/evm/x/feemarket
+store_prefix: "feemarket"
+proto_package: "cosmos.evm.feemarket.v1"
+depends_on:
+  - x/evm
+provides:
+  - EIP-1559 dynamic base fee
+  - Block gas tracking
+key_types:
+  - Keeper
+  - Params
+  - BaseFee
+maintainers:
+  - Cosmos Labs
+status: stable

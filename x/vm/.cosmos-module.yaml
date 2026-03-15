@@ -1,0 +1,25 @@
+module: x/evm
+repo: cosmos/evm
+go_package: github.com/cosmos/evm/x/vm
+store_prefix: "evm"
+proto_package: "cosmos.evm.v1"
+depends_on:
+  - cosmos-sdk/x/auth
+  - cosmos-sdk/x/bank
+  - cosmos-sdk/x/staking
+  - cosmos-sdk/x/params
+provides:
+  - EVM execution environment (go-ethereum)
+  - StateDB implementation bridging EVM and Cosmos state
+  - EVM transaction processing (MsgEthereumTx)
+  - EVM precompile framework
+key_types:
+  - MsgEthereumTx
+  - StateDB
+  - Keeper
+  - EVMConfig
+  - ChainConfig
+maintainers:
+  - Cosmos Labs
+status: stable
+breaking_changes: "v0.6.0 - IBC Transfer wrapper removed; use precompiles/ics20 precompile"
