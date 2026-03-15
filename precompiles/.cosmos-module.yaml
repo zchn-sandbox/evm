@@ -1,0 +1,11 @@
+module: precompiles
+repo: cosmos/evm
+go_package: github.com/cosmos/evm/precompiles
+provides:
+  - Native Go precompiled EVM contracts
+  - Cosmos SDK access from Solidity (staking, bank, gov, distribution, ICS20, ICS02)
+  - ERC20 wrapped native tokens (WERC20)
+notes: "Precompile addresses are fixed constants and MUST NOT change between versions"
+maintainers:
+  - Cosmos Labs
+status: stable

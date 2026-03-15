@@ -1,0 +1,20 @@
+module: x/erc20
+repo: cosmos/evm
+go_package: github.com/cosmos/evm/x/erc20
+store_prefix: "erc20"
+proto_package: "cosmos.evm.erc20.v1"
+depends_on:
+  - x/evm
+  - cosmos-sdk/x/bank
+  - cosmos-sdk/x/auth
+provides:
+  - ERC20 to Cosmos SDK bank token bidirectional conversion
+  - TokenPair registry mapping ERC20 contracts to Cosmos denoms
+key_types:
+  - MsgConvertCoin
+  - MsgConvertERC20
+  - TokenPair
+  - Keeper
+maintainers:
+  - Cosmos Labs
+status: stable
